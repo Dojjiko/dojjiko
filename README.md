@@ -9,6 +9,8 @@
 
 <sub>interact heavily encouraged and cuddles unless stated not
 
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=jwenjian.visitor-badge&left_text=(˶-‸҂˶)&left_color=grey&right_color=blue) 
+
 
 
 
